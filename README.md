@@ -145,8 +145,8 @@ graph TB
 
 #### 1️⃣ Clone the Repository
 ```bash
-git clone <your-repository-url>
-cd Deeplearning_AI
+git clone https://github.com/WillingLau/Intelligent_Document_QA_System.git
+cd Intelligent_Document_QA_System
 ```
 
 #### 2️⃣ Configure Environment Variables
